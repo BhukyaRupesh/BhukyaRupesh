@@ -1,85 +1,65 @@
-# Hey, I'm Rupesh Rathod! 👋
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=bhukyarupesh"><img src="https://www.gitskins.com/api/section/hero?username=bhukyarupesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189783215%3Fu%3D6e834c54f5124229b5ee5344a0b61fab01e87aef%26v%3D4" alt="bhukyarupesh hero visual" /></a>
+</p>
 
-**AIML Student | Aspiring AI Engineer | Curious Developer**
+<p align="center"><b>Rupesh Rathod</b> · Product-minded developer<br/><sub>I'm Rupesh, an Artificial Intelligence and Machine Learning (AIML) student with a strong interest in technology, innovation, and product development.</sub></p>
 
-I'm an Artificial Intelligence and Machine Learning student passionate about technology, programming, and building things that make sense.
+<p align="center"><a href="https://github.com/bhukyarupesh">GitHub</a></p>
 
-I believe the best way to learn something is to understand it, experiment with it, and build it independently. I'm constantly exploring new technologies, improving my skills, and turning ideas into practical solutions.
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-## 🚀 About Me
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=bhukyarupesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189783215%3Fu%3D6e834c54f5124229b5ee5344a0b61fab01e87aef%26v%3D4" alt="bhukyarupesh projects visual" />
+</p>
 
-- 🎓 Currently pursuing Artificial Intelligence & Machine Learning.
-- 💻 Learning programming and software development.
-- 🤖 Interested in Artificial Intelligence, Machine Learning, and Robotics.
-- 🐍 Exploring Python through CS50P.
-- 🔐 Exploring Cybersecurity and modern development technologies.
-- 🛠️ Interested in building real-world applications and innovative projects.
-- 🌱 Continuously learning, experimenting, and improving.
-- 🎯 Working towards becoming a skilled and independent engineer.
+- [BhukyaRupesh](https://github.com/BhukyaRupesh/BhukyaRupesh) · ★ 0 — BhukyaRupesh's GitHub profile README
+- [skills-introduction-to-github-](https://github.com/BhukyaRupesh/skills-introduction-to-github-) · ★ 0 — My clone repository
+- [CS50-PYTHON](https://github.com/BhukyaRupesh/CS50-PYTHON) · ★ 0 — CS50 Introduction to Programming with Python
 
-## 💡 Technologies & Tools
+</details>
 
-### Currently Learning and Exploring
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-- Python
-- Artificial Intelligence & Machine Learning
-- Git & GitHub
-- VS Code
-- Linux
-- Cybersecurity
-- Docker
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=bhukyarupesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189783215%3Fu%3D6e834c54f5124229b5ee5344a0b61fab01e87aef%26v%3D4" alt="bhukyarupesh stack visual" />
+</p>
 
-## 📚 My Learning Journey
+</details>
 
-I'm building my foundation step by step through practical learning.
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-- [x] Started learning Python.
-- [x] Completed CS50P – Problem Set 0: Indoor Voice.
-- [ ] Continuing CS50P – Playback Speed and upcoming problem sets.
-- [ ] Improving Git and GitHub skills.
-- [ ] Exploring AI and Machine Learning.
-- [ ] Building practical projects.
-- [ ] Developing problem-solving skills.
+<b>3</b> public repositories, <b>0</b> stars, <b>32</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
 
-## 🔨 Projects & Ideas
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=bhukyarupesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189783215%3Fu%3D6e834c54f5124229b5ee5344a0b61fab01e87aef%26v%3D4" alt="bhukyarupesh stats visual" />
+</p>
 
-I enjoy exploring ideas and transforming them into working solutions.
+</details>
 
-Some areas I'm interested in building:
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-- 🤖 AI-powered personal assistants.
-- 💬 Modern messaging applications.
-- 🚨 Smart emergency communication devices.
-- 🧠 Practical AI and Machine Learning applications.
-- 🔐 Cybersecurity-related projects.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=bhukyarupesh&theme=neon" alt="bhukyarupesh contribution activity" />
+</p>
 
-## 🎯 My Goals
+</details>
 
-- Build strong programming fundamentals.
-- Become proficient in AI and Machine Learning.
-- Develop meaningful real-world projects.
-- Improve problem-solving and communication skills.
-- Contribute to open-source projects.
-- Become a self-dependent engineer who can turn ideas into reality.
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-## 📊 My Developer Mindset
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=bhukyarupesh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F189783215%3Fu%3D6e834c54f5124229b5ee5344a0b61fab01e87aef%26v%3D4" alt="bhukyarupesh social visual" />
+</p>
 
-> "I don't want to just learn how things work. I want to understand them, build them, break them, improve them, and create something meaningful."
+</details>
 
-## 🤝 Let's Connect
-
-I'm always open to learning, collaboration, sharing ideas, and exploring new technologies.
-
-Keep Learning. Keep Building. Keep Growing. 🚀
-
-## GitHub
-
-<a href="https://github.com/BhukyaRupesh">
-  <img src="https://github-readme-stats.vercel.app/api?username=BhukyaRupesh&show_icons=true&theme=transparent" alt="BhukyaRupesh's GitHub stats" />
-</a>
-
-- GitHub: [@BhukyaRupesh](https://github.com/BhukyaRupesh)
-
----
-
-⭐ This repository represents my learning journey, experiments, projects, and continuous growth as a developer.
+<p align="center"><sub>Rupesh Rathod · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=bhukyarupesh">GitSkins</a></sub></p>
