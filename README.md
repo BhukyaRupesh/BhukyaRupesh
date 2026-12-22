@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm BhukyaRupesh 👋
 
-<!--
-**BhukyaRupesh/BhukyaRupesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer focused on learning, building projects, and improving my problem-solving skills.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in software development and open-source projects
+- 🌱 Continuously learning programming and modern development tools
+- 🚀 Looking for opportunities to build, collaborate, and grow
+
+## Skills
+
+- Git and GitHub
+- Python
+- C
+- Problem solving
+
+## GitHub
+
+<a href="https://github.com/BhukyaRupesh">
+  <img src="https://github-readme-stats.vercel.app/api?username=BhukyaRupesh&show_icons=true&theme=transparent" alt="BhukyaRupesh's GitHub stats" />
+</a>
+
+## Connect
+
+- GitHub: [@BhukyaRupesh](https://github.com/BhukyaRupesh)
